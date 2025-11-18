@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veloura - Home</title>
+    <link rel="shortcut icon" href="./assets/images/logo/logo.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">Veloura</a>
+            <nav class="navbar-nav" id="navbarNav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="collections.html" class="nav-link">Collection</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="navbar-actions">
+                <button class="nav-action-btn search-btn" id="searchBtn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="nav-action-btn cart-btn" id="cartBtn" aria-label="Open Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="navbar-toggler" id="navbarToggler" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="search-bar" id="searchBar">
+            <input type="text" placeholder="Search products..." class="search-input" id="searchInput">
+            <button class="close-search-btn" id="closeSearchBar" aria-label="Close search bar">&times;</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="hero-title-line1">Travel Ready.</span>
+                        <span class="hero-title-line2">Discover Your Perfect Luggage.</span>
+                    </h1>
+                    <p class="hero-subtitle">Explore premium traveling bags designed for every journey, from city trips to global adventures.</p>
+                    <div class="hero-buttons">
+                        <a href="collections.html" class="btn btn-primary">Shop Now</a>
+                        <a href="collections.html#categories" class="btn btn-secondary">Explore</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <img src="./assets/images/products/bags/bag1.jpg" alt="Bag" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="bento-grid-section container py-section">
+             <h2 class="section-title">Shop by Category</h2>
+             <div class="bento-grid">
+                <a href="collections.html?category=trolley-bags" class="bento-item bento-item-1" data-category="Trolley Bags">
+                    <img src="./assets/images/products/bags/bag1.jpg" alt="Trolley Bags">
+                    <div class="bento-item-overlay"><h3>Trolley Bags</h3></div>
+                </a>
+                <a href="collections.html?category=duffel-bags" class="bento-item bento-item-2" data-category="Duffel Bags">
+                    <img src="./assets/images/products/bags/bag2.jpg" alt="Duffel Bags">
+                    <div class="bento-item-overlay"><h3>Duffel Bags</h3></div>
+                </a>
+                <a href="collections.html?category=backpacks" class="bento-item bento-item-3" data-category="Backpacks">
+                    <img src="./assets/images/products/bags/bag3.jpg" alt="Backpacks">
+                    <div class="bento-item-overlay"><h3>Backpacks</h3></div>
+                </a>
+                 <a href="collections.html?category=cabin-luggage" class="bento-item bento-item-4" data-category="Cabin Luggage">
+                    <img src="./assets/images/products/bags/bag4.jpg" alt="Cabin Luggage">
+                    <div class="bento-item-overlay"><h3>Cabin Luggage</h3></div>
+                </a>
+                <a href="collections.html?category=travel-accessories" class="bento-item bento-item-5" data-category="Travel Accessories">
+                    <img src="./assets/images/products/bags/bag5.jpg" alt="Travel Accessories">
+                    <div class="bento-item-overlay"><h3>Travel Accessories</h3></div>
+                </a>
+                <a href="collections.html?category=luxury-luggage" class="bento-item bento-item-6" data-category="Luxury Luggage">
+                    <img src="./assets/images/products/bags/bag1.jpg" alt="Luxury Luggage">
+                    <div class="bento-item-overlay"><h3>Luxury Luggage</h3></div>
+                </a>
+             </div>
+        </section>
+
+        <section id="sales" class="sales-section container py-section">
+            <h2 class="section-title">Flash Sale!</h2>
+            <div class="sales-grid">
+
+                <div class="product-card">
+                    <img src="./assets/images/products/bags/bag1.jpg" alt="Sale Product 1" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Trolley Bag</h3>
+                        <p class="product-price"><span class="sale-price">$79.99</span> <span class="original-price">$99.99</span></p>
+                        <button class="btn btn-primary add-to-cart-btn" data-product-id="sale1">Add to Cart</button>
+                    </div>
+                    <span class="sale-tag">SALE</span>
+                </div>
+
+                <div class="product-card">
+                    <img src="./assets/images/products/bags/bag2.jpg" alt="Sale Product 2" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-name">Durable Duffel Bag</h3>
+                        <p class="product-price"><span class="sale-price">$129.99</span> <span class="original-price">$159.99</span></p>
+                        <button class="btn btn-primary add-to-cart-btn" data-product-id="sale2">Add to Cart</button>
+                    </div>
+                     <span class="sale-tag">SALE</span>
+                </div>
+
+                <div class="product-card">
+                    <img src="./assets/images/products/bags/bag3.jpg" alt="Sale Product 3" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-name">Lightweight Backpack</h3>
+                        <p class="product-price"><span class="sale-price">$199.99</span> <span class="original-price">$249.99</span></p>
+                        <button class="btn btn-primary add-to-cart-btn" data-product-id="sale3">Add to Cart</button>
+                    </div>
+                     <span class="sale-tag">SALE</span>
+                </div>
+
+                <div class="product-card">
+                    <img src="./assets/images/products/bags/bag4.jpg" alt="Sale Product 4" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-name">Cabin Luggage Set</h3>
+                        <p class="product-price"><span class="sale-price">$249.99</span> <span class="original-price">$299.99</span></p>
+                        <button class="btn btn-primary add-to-cart-btn" data-product-id="sale4">Add to Cart</button>
+                    </div>
+                     <span class="sale-tag">SALE</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section py-section">
+            <div class="container">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="testimonial-carousel-wrapper">
+                    <div class="testimonial-carousel" id="testimonialCarousel">
+                        <div class="testimonial-card">
+                            <img src="./assets/images/testimonials/man1.jpg" alt="Client 1" class="testimonial-avatar">
+                            <p class="testimonial-quote">"Veloura's luggage is built to last! I've traveled the world with their bags and they handle everything perfectly."</p>
+                            <h4 class="testimonial-name">- Alex P.</h4>
+                            <p class="testimonial-role">Frequent Traveler</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <img src="./assets/images/testimonials/man2.jpg" alt="Client 2" class="testimonial-avatar">
+                            <p class="testimonial-quote">"The best luggage shop I've found. Durable, stylish, and great prices. My go-to for all travel needs!"</p>
+                            <h4 class="testimonial-name">- Jamie L.</h4>
+                             <p class="testimonial-role">Business Traveler</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <img src="./assets/images/testimonials/woman3.jpg" alt="Client 3" class="testimonial-avatar">
+                            <p class="testimonial-quote">"Their travel bags are lightweight yet spacious. Perfect for my adventures around the globe!"</p>
+                            <h4 class="testimonial-name">- Casey B.</h4>
+                             <p class="testimonial-role">Adventure Seeker</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <img src="./assets/images/testimonials/woman4.jpg" alt="Client 4" class="testimonial-avatar">
+                            <p class="testimonial-quote">"Premium quality luggage at affordable prices. Veloura has everything from backpacks to luxury suitcases."</p>
+                            <h4 class="testimonial-name">- Morgan R.</h4>
+                             <p class="testimonial-role">Travel Blogger</p>
+                        </div>
+                    </div>
+                    <button class="carousel-btn prev-btn" id="prevTestimonial" aria-label="Previous testimonial">&lt;</button>
+                    <button class="carousel-btn next-btn" id="nextTestimonial" aria-label="Next testimonial">&gt;</button>
+                </div>
+                 <div class="carousel-dots" id="testimonialDots"></div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <button class="close-cart-btn" id="closeCartModal" aria-label="Close cart">&times;</button>
+            <h2>Your Cart</h2>
+            <div id="cartItemsContainer">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotal">0.00</span></strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Veloura</div>
+                <div class="footer-links">
+                    <a href="#" aria-label="Veloura on Facebook">Facebook</a>
+                    <a href="#" aria-label="Veloura on Instagram">Instagram</a>
+                    <a href="#" aria-label="Veloura on Twitter">Twitter</a>
+                    <a href="#" aria-label="Veloura on Pinterest">Pinterest</a>
+                </div>
+                <div class="footer-copy">
+                    &copy; <span id="currentYear"></span> Veloura. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

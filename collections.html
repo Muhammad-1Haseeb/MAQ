@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veloura - Traveling Bags Collection</title>
+    <link rel="shortcut icon" href="./assets/images/logo/logo.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">Veloura</a>
+            <nav class="navbar-nav" id="navbarNav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="collections.html" class="nav-link active">Collection</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="navbar-actions">
+                <button class="nav-action-btn search-btn" id="searchBtn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="nav-action-btn cart-btn" id="cartBtn" aria-label="Open Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="navbar-toggler" id="navbarToggler" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="search-bar" id="searchBar">
+            <input type="text" placeholder="Search products..." class="search-input" id="searchInput">
+            <button class="close-search-btn" id="closeSearchBar" aria-label="Close search bar">&times;</button>
+        </div>
+    </header>
+
+    <main>
+        
+        
+        <section class="container py-section">
+            <h2 class="section-title" id="collectionTitle">All Products</h2>
+            <div class="filters-toolbar" id="filtersToolbar">
+                <label for="categoryFilter">Filter by Category:</label>
+                <select id="categoryFilter" class="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="trolley-bags">Trolley Bags</option>
+                    <option value="duffel-bags">Duffel Bags</option>
+                    <option value="backpacks">Backpacks</option>
+                    <option value="cabin-luggage">Cabin Luggage</option>
+                    <option value="travel-accessories">Travel Accessories</option>
+                    <option value="luxury-luggage">Luxury Luggage</option>
+                </select>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be loaded here by JavaScript -->
+                 <p class="loading-text">Loading products...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal-btn" id="closeProductModal">&times;</span>
+            <div class="modal-product-image-container">
+                <img src="" alt="Product Image" id="modalProductImage" class="modal-product-image">
+            </div>
+            <div class="modal-product-details-container">
+                <h3 id="modalProductName">Product Name</h3>
+                <p id="modalProductDescription">Product description goes here.</p>
+                <p class="modal-product-price" id="modalProductPrice">$0.00</p>
+                <div class="modal-options">
+                    <label for="modalProductColor">Color:</label>
+                    <select id="modalProductColor" name="color">
+                        <!-- Options will be populated by JS -->
+                    </select>
+                    <label for="modalProductSize">Size:</label>
+                    <select id="modalProductSize" name="size">
+                        <!-- Options will be populated by JS -->
+                    </select>
+                </div>
+                <button class="btn btn-primary add-to-cart-btn-modal" id="modalAddToCartBtn">Add to Cart</button>
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <button class="close-cart-btn" id="closeCartModalCollections" aria-label="Close cart">&times;</button>
+            <h2>Your Cart</h2>
+            <div id="cartItemsContainerCollections">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotalCollections">0.00</span></strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtnCollections">Proceed to Checkout</button>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Veloura</div>
+                <div class="footer-links">
+                     <a href="#" aria-label="Veloura on Facebook">Facebook</a>
+                    <a href="#" aria-label="Veloura on Instagram">Instagram</a>
+                    <a href="#" aria-label="Veloura on Twitter">Twitter</a>
+                    <a href="#" aria-label="Veloura on Pinterest">Pinterest</a>
+                </div>
+                <div class="footer-copy">
+                    &copy; <span id="currentYearCollections"></span> Veloura. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

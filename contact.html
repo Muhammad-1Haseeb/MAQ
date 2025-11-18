@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veloura - Contact Us</title>
+    <link rel="shortcut icon" href="./assets/images/logo/logo.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">Veloura</a>
+            <nav class="navbar-nav" id="navbarNav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="collections.html" class="nav-link">Collection</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="navbar-actions">
+                <button class="nav-action-btn search-btn" id="searchBtn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="nav-action-btn cart-btn" id="cartBtn" aria-label="Open Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="navbar-toggler" id="navbarToggler" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="search-bar" id="searchBar">
+            <input type="text" placeholder="Search products..." class="search-input" id="searchInput">
+            <button class="close-search-btn" id="closeSearchBar" aria-label="Close search bar">&times;</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-hero-section">
+            <div class="container">
+                 <h1 class="contact-hero-title">Get In Touch</h1>
+                 <p class="contact-hero-subtitle">We're here to help and answer any question you might have. We look forward to hearing from you!</p>
+            </div>
+        </section>
+
+        <section class="contact-form-section container py-section">
+            <h2 class="section-title">Send Us a Message</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <div id="formMessage" class="form-message" aria-live="polite"></div>
+        </section>
+
+        
+
+    </main>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <button class="close-cart-btn" id="closeCartModalContact" aria-label="Close cart">&times;</button>
+            <h2>Your Cart</h2>
+            <div id="cartItemsContainerContact">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-total">
+                <strong>Total: $<span id="cartTotalContact">0.00</span></strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtnContact">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Veloura</div>
+                <div class="footer-links">
+                     <a href="#" aria-label="Veloura on Facebook">Facebook</a>
+                    <a href="#" aria-label="Veloura on Instagram">Instagram</a>
+                    <a href="#" aria-label="Veloura on Twitter">Twitter</a>
+                    <a href="#" aria-label="Veloura on Pinterest">Pinterest</a>
+                </div>
+                <div class="footer-copy">
+                    &copy; <span id="currentYearContact"></span> Veloura. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
